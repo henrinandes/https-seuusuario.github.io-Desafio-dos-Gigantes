@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Minha Primeira Página</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            text-align: center;
+            margin: 0;
+            padding: 50px;
+            transition: background-color 0.5s ease;
+        }
+
+        h1 {
+            color: #2e8b57;
+            font-size: 48px;
+        }
+
+        p {
+            font-size: 24px;
+            color: #333;
+        }
+
+        .barra {
+            display: inline-block;
+            background-color: #2e8b57;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #2e8b57;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #3cb371;
+        }
+
+        .media-area {
+            margin-top: 30px;
+        }
+
+        .media-area img, .media-area video {
+            max-width: 80%;
+            border: 3px solid #2e8b57;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Desafio dos Gigantes!</h1>
+    <p>Este é o meu primeiro código em <span class="barra">HTML</span> com <span class="barra">CSS</span> e <span class="barra">JavaScript</span>.</p>
+    <button onclick="mudarCor()">Mudar cor de fundo</button>
+
+    <!-- Área para imagem ou vídeo -->
+    <div class="media-area">
+        <h2>Minha mídia</h2>
+        <!-- Exemplo de imagem -->
+        <img src="c:\Users\henri\OneDrive\Área de Trabalho\image\1c4fe5aa-df57-4c91-beb5-7015cf16dd3d.jpg" alt="Imagem de exemplo">
+        
+        <!-- Exemplo de vídeo -->
+        <video controls>
+            <source src="video.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+        </video>
+    </div>
+
+    <script>
+        function mudarCor() {
+            const corAleatoria = "#" + Math.floor(Math.random()*16777215).toString(16);
+            document.body.style.backgroundColor = corAleatoria;
+        }
+    </script>
+</body>
+</html>
